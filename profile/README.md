@@ -47,7 +47,7 @@ One command installs Dux Modular Shell and its dependencies on Arch, Fedora, Deb
 | [dux-plugins](https://github.com/duxlabs-dev/dux-plugins) | First-party plugins for Dux Shell |
 | [dux-plugin-registry](https://github.com/duxlabs-dev/dux-plugin-registry) | Official and third-party plugins and themes |
 | [dux-repo](https://github.com/duxlabs-dev/dux-repo) | Distro packaging |
-| [dux-qt-base](https://github.com/duxlabs-dev/dux-qt-base) | Dux Qt application SDK, forked from Quickshell |
+| [dux-qt-runtime](https://github.com/duxlabs-dev/dux-qt-runtime) | Dux Qt application SDK, forked from Quickshell |
 | [dux-qml-common](https://github.com/duxlabs-dev/dux-qml-common) | Shared QML components |
 | [dux-go](https://github.com/duxlabs-dev/dux-go) | Common Go packages |
 
